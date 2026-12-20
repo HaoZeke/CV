@@ -35,7 +35,7 @@ jobs:
             etoolbox fancyhdr fontawesome5 fontspec geometry
             gettitlestring graphics graphics-cfg graphics-def
             greek-fontenc hyperref isodate kvdefinekeys kvoptions
-            kvsetkeys l3backend l3kernel l3packages metalogo
+            kvsetkeys l3kernel l3packages metalogo
             microtype moderncv multirow pgf realscripts
             substr textpos tipa titlesec ulem unicode-data
             wrapfig xcolor xltxtra xunicode
@@ -45,7 +45,7 @@ jobs:
       - name: Build all CV variants
         run: pixi run all
 
-      - name: Guard title leak and onepage length
+      - name: Check the title and the lengths of the short CVs
         run: |
           if grep -n 'literate master' build/full/cv.tex cv.org; then
             echo "internal TITLE leaked into export or source" >&2
@@ -57,6 +57,16 @@ jobs:
             exit 1
           fi
 
+          for pair in twopage:2 grant:3; do
+            variant=${pair%:*}
+            pages=${pair#*:}
+            if ! grep -q "Output written on cv.xdv ($pages pages" "build/$variant/cv.log"; then
+              echo "$variant CV must have $pages pages" >&2
+              grep 'Output written on' "build/$variant/cv.log" || true
+              exit 1
+            fi
+          done
+
       - name: Collect PDFs
         run: |
           mkdir -p artifacts
@@ -64,6 +74,9 @@ jobs:
           cp build/twopage/cv.pdf artifacts/RG_CV_TwoPage.pdf
           cp build/onepage/cv.pdf artifacts/RG_CV_OnePage.pdf
           cp build/grant/cv.pdf artifacts/RG_CV_Grant3Page.pdf
+          git rev-parse HEAD > artifacts/SOURCE
+          sha256sum shared/publications.bib > artifacts/SHA256SUMS
+          (cd artifacts && sha256sum SOURCE *.pdf >> SHA256SUMS)
 
       - name: Push to pdfs branch
         env:
@@ -73,7 +86,7 @@ jobs:
           cd artifacts
           git init
           git checkout --orphan pdfs
-          git add *.pdf
+          git add *.pdf SOURCE SHA256SUMS
           git -c user.name="github-actions" -c user.email="actions@github.com" \
             commit -m "Update CV PDFs ($(date -u +%Y-%m-%d))"
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"

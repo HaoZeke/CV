@@ -58,7 +58,9 @@ Misc/                # non-build ancillary PDFs
 ## CI
 
 GitHub Actions builds all variants on push to `main` and publishes PDFs to the
-`pdfs` orphan branch. [zizmor](https://github.com/zizmorcore/zizmor) scans the
+`pdfs` orphan branch. The branch also contains `SOURCE`, the source commit,
+and `SHA256SUMS`, covering that file, the PDFs and the source bibliography.
+The build checks that the short variants fit one, two and three pages. [zizmor](https://github.com/zizmorcore/zizmor) scans the
 workflows on push and pull request.
 
 ## License
