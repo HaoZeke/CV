@@ -36,9 +36,9 @@ jobs:
             gettitlestring graphics graphics-cfg graphics-def
             greek-fontenc hyperref isodate kvdefinekeys kvoptions
             kvsetkeys l3kernel l3packages metalogo
-            microtype moderncv multirow pgf realscripts
+            microtype moderncv multirow needspace pgf realscripts
             substr textpos tipa titlesec ulem unicode-data
-            wrapfig xcolor xltxtra xunicode
+            wrapfig xcolor xltxtra xpatch xunicode
             lm lm-math collection-fontsrecommended
             fontawesome6
 
