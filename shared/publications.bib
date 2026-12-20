@@ -193,7 +193,7 @@
   publisher       = {{Springer}},
   location        = {{Singapore}},
   doi             = {10.1007/978-981-15-9259-1_172},
-  url             = {10.1007/978-981-15-9259-1_172},
+  url             = {https://doi.org/10.1007/978-981-15-9259-1_172},
   abstract        = {Spatiotemporal control aspects of pulsed laser experiments
                   rely on the ability to modulate the shape of the generated
                   pulses efficiently. Drawing from current state-of-the-art
@@ -526,4 +526,23 @@
   eprint = {2606.06434},
   eprinttype = {arxiv},
   keywords = {journal, selected}
+}
+
+@misc{goswamiGPRidgeGaussianprocess2026,
+  mypdf = {https://arxiv.org/abs/2611.20591},
+  title = {{{GPRidge}}: {{Gaussian}}-process Accelerated Calculations of Minimum Energy Paths and First-order Saddle Points},
+  author = {Goswami, Rohit and Masterov, Maxim and Kamath, Satish and Pe{\~n}a-Torres, Alejandro and Vishart, Andreas Lynge and Bligaard, Thomas and J{\'o}nsson, Hannes},
+  year = {2026},
+  month = nov,
+  date = {2026-11-16},
+  number = {arXiv:2611.20591},
+  eprint = {2611.20591},
+  eprinttype = {arxiv},
+  primaryclass = {physics.chem-ph},
+  publisher = {{arXiv}},
+  doi = {10.48550/arXiv.2611.20591},
+  url = {https://arxiv.org/abs/2611.20591},
+  abstract = {GPRidge is a Gaussian-process (GP) library with compiled-language and Python bindings for minimum-energy path and first-order saddle-point calculations. An evaluation controller uses GP predictions to update atomic coordinates, passing the fitted energy surface and measured energies and forces from the path search directly to local saddle refinement. New calculator evaluations refine the surrogate and verify candidate stationary points. Molecular acceptance requires measured-force convergence and an independent Hessian with one negative eigenvalue; a resolved second negative mode triggers an escape and renewed refinement. The library provides a joint inverse-distance GP for molecules and a pair-spline plus local GP residual for periodic systems. Benchmarks cover the 24 Baker-Chan and 20 Birkholz-Schlegel molecular reactions on the Universal Model for Atoms (UMA-S-1.1) and 72 Pt heptamer and island rearrangements on Pt(111) with a Morse potential. On matched Baker-Chan reactions, GPRidge uses 7.8- and 7.0-fold fewer evaluations than climbing-image (CI-NEB) and off-path climbing-image (OCI-NEB) nudged elastic bands, cutting validation-inclusive CI-NEB time by 41 percent. All 20 Birkholz-Schlegel saddles pass the independent index-one check versus 17 for the classical dimer from the same path maxima, using 6.4-fold fewer evaluations on those 17 reactions. All 72 Pt(111) paths meet the OptBench force criteria in median counts of 30 and 23 evaluations versus 778 and 443 for CI-NEB. A device-resident Kokkos GPU posterior and CUDA 13 CusolverEigh backend accelerate covariance conditioning and dense eigensolves by over two orders of magnitude, shortening complete GPU UMA searches up to 5.4-fold in EasyBuild/EESSI modules.},
+  archiveprefix = {arXiv},
+  keywords = {preprint}
 }
