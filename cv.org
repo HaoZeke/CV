@@ -480,23 +480,12 @@ The rest of the document is written within the ~begin{document}~ environment.
 #+end_export
 
 * Research profile
-I develop numerical algorithms and software systems for scientific computing and AI. I maintain NumPy's f2py, co-maintain Airspeed Velocity, and lead development of eOn. My Leidarljos project develops persistent memory, provenance, and coordination across AI tools. My scientific software connects computer science with computational chemistry, biology, and earth sciences through gpridge, anneal, metatensor/metatomic, d-SEAMS, rsx, and Flowy. My work at SURF and with IHPC connects this research to national HPC infrastructure.
+I develop numerical algorithms and software systems for scientific computing and AI. I maintain NumPy's f2py, co-maintain Airspeed Velocity, and lead development of eOn. My Leidarljos project develops persistent memory, provenance, and coordination across AI tools. My scientific software connects computer science with computational chemistry, biology, and earth sciences through gpridge, anneal, metatensor/metatomic, d-SEAMS, rsx, and Flowy. My work with IHPC connects this research to national HPC infrastructure.
 
 * Work Experience :cventries:
 :PROPERTIES:
 :CUSTOM_ID: wexp
 :END:
-** SURF :cventry:
-:PROPERTIES:
-:CV_ENV: cventry
-:FROM: July 2026
-:TO: \textsc{present}
-:LOCATION: Amsterdam, Netherlands
-:NOTE: HPC Advisor
-:EMPLOYER: SURF
-:END:
-Support for Snellius, the Dutch national supercomputer; scientific software in the EasyBuild and EESSI stacks, performance investigation, and the Promising Applications programme. Work with the MultiXscale community and with Geert-Jan Kroes's Leiden group on QMCPACK.
-
 ** Lab COSMO :cventry:
 :PROPERTIES:
 :CV_ENV: cventry
@@ -992,15 +981,6 @@ Have worked with student bodies to rescue and care for local animals. Also desig
 :NOTE: Accepted project
 :END:
 With Bas Terwijn, University of Amsterdam. Carpentries lesson development on object identity, mutation, aliasing, and shared state.
-
-** HPC and software-workflow training material :cventry:
-:PROPERTIES:
-:CV_ENV: cventry
-:FROM: 2026
-:TO: Present
-:EMPLOYER: SURF
-:END:
-Internal Jenkins course material on the build-and-test workflow and HPC labs using ReFrame to check execution and numerical results. Worked examples, diagnostic exercises, and deliberate failures.
 
 ** HBV505M Software Quality Management :cventry:
 :PROPERTIES:
@@ -2444,7 +2424,7 @@ Seminar and research visit on saddle searches and first-principles software.
 :EMPLOYER: Leiden University
 :LOCATION: Leiden
 :END:
-Theory seminar, hosted by Jörg Meyer. Dimers, climbing images, and Gaussian processes; QMCPACK collaboration with Geert-Jan Kroes through SURF.
+Theory seminar, hosted by Jörg Meyer. Dimers, climbing images, and Gaussian processes; QMCPACK collaboration with Geert-Jan Kroes.
 
 ** NEB and Dimer within scope of ML :cventry:
 :PROPERTIES:
