@@ -94,9 +94,10 @@ I prefer [[https://macarthur.me/color/rgb(1,52,64)][this one]].
 \newcommand{\spacesection}{\vspace{0.4cm}}
 \newcommand{\spacesubsection}{\vspace{0.2cm}}
 
-% Keep headings with the first lines of their entries.
+% Keep headings with the first lines of their entries. An entry does not break over two pages,
+% so the heading of a section also needs room for an entry of four lines.
 \usepackage{needspace}
-\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\section}{\Needspace{8\baselineskip}}{}{}
 \pretocmd{\subsection}{\Needspace{5\baselineskip}}{}{}
 
 % Reserve enough footer width for two-digit page numbers.
