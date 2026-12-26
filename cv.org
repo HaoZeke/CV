@@ -3248,9 +3248,9 @@ Scholar: https://scholar.google.com/citations?hl=en&user=36gIdJMAAAAJ
 
 \runsubsection{Lab COSMO, EPFL}
 \descript{| Systems Specialist (Postdoctoral Researcher)}
-\location{2025 -- Present | Lausanne, Switzerland}
+\location{May 2025 -- June 2026 | Lausanne, Switzerland}
 \begin{itemize}
-\item Developing the \texttt{metatensor} ecosystem for interoperable atomistic machine learning with Prof. Michele Ceriotti and Dr. Guillaume Fraux
+\item Developed the \texttt{metatensor} ecosystem for interoperable atomistic machine learning with Prof. Michele Ceriotti and Dr. Guillaume Fraux
 \item Integration of machine learning potentials with GROMACS; DLPack support for zero-copy tensor interoperability across C++, Python, Rust, and Fortran
 \end{itemize}
 
@@ -3267,7 +3267,7 @@ Scholar: https://scholar.google.com/citations?hl=en&user=36gIdJMAAAAJ
 
 \runsubsection{University of Iceland}
 \descript{| Doctoral Researcher (Rann\'{i}s Doctoral Grant PI)}
-\location{2019 -- 2024 | Reykjav\'{i}k, Iceland}
+\location{2019 -- 2025 | Reykjav\'{i}k, Iceland}
 \begin{itemize}
 \item Principal investigator: ``Magnetic interactions of itinerant electrons modeled using Bayesian machine learning'' (Rann\'{i}s Research Fund)
 \item Developed Gaussian process accelerated saddle point search methods (climbing image NEB, dimer) with adaptive pruning
@@ -3314,7 +3314,7 @@ First Division.
 
 \section{Grants and Awards}
 
-\runsubsection{COST Action CA23158 Co-Proposer}
+\runsubsection{COST Action CA24106 Co-Proposer}
 \descript{| 575k EUR, 2025--2029}
 European Cooperation in Science and Technology network proposal.
 
@@ -3472,9 +3472,9 @@ C++ \textbullet{} Python \textbullet{} R \textbullet{} Fortran \textbullet{} Rus
 
 \runsubsection{Lab COSMO, EPFL}
 \descript{| Systems Specialist (Postdoc)}
-\location{2025 -- Present | Lausanne, Switzerland}
+\location{May 2025 -- June 2026 | Lausanne, Switzerland}
 \vspace{\topsep}
-Working with Prof. Michele Ceriotti and Dr. Guillaume Fraux on the \texttt{metatensor} ecosystem for interoperable atomistic machine learning, including GROMACS integration and DLPack support.
+Worked with Prof. Michele Ceriotti and Dr. Guillaume Fraux on the \texttt{metatensor} ecosystem for interoperable atomistic machine learning, including GROMACS integration and DLPack support.
 
 \sectionspace
 
@@ -3487,7 +3487,7 @@ Scaling off-lattice kinetic monte carlo to over a million atoms with Prof. Laure
 
 \runsubsection{University of Iceland}
 \descript{| Doctoral Researcher}
-\location{2019 -- 2024 | Reykjav\'{i}k, Iceland}
+\location{2019 -- 2025 | Reykjav\'{i}k, Iceland}
 Rann\'{i}s Doctoral Grant PI: Bayesian ML for saddle point searches on potential energy surfaces. Supervised by Prof. Hannes J\'{o}nsson.
 
 \sectionspace
@@ -3688,10 +3688,9 @@ Researcher and scientific-software engineer working on Gaussian-process saddle p
 \end{itemize}
 
 \section{Appointments}
-\entry{SURF B.V.}{2026--present}{HPC Advisor, Netherlands}{Supports Dutch national research infrastructure and production HPC users across compute, workflow, and reproducibility.}
-\entry{Lab COSMO, EPFL}{2025--2026}{Systems Specialist, Switzerland}{Developed \texttt{metatensor}/\texttt{metatomic} atomistic-ML infrastructure with Prof. Michele Ceriotti and Dr. Guillaume Fraux; worked on GROMACS ML/MM integration and zero-copy tensor exchange across C++, Python, Rust, and Fortran.}
+\entry{Lab COSMO, EPFL}{May 2025--June 2026}{Systems Specialist, Switzerland}{Developed \texttt{metatensor}/\texttt{metatomic} atomistic-ML infrastructure with Prof. Michele Ceriotti and Dr. Guillaume Fraux; worked on GROMACS ML/MM integration and zero-copy tensor exchange across C++, Python, Rust, and Fortran.}
 \entry{Queen's University}{2025}{Visiting Researcher, Canada}{Scaled off-lattice/object kinetic Monte Carlo past million-atom regimes with Prof. Laurent B\'{e}land for long-time event-network evolution.}
-\entry{University of Iceland}{2019--2024}{Doctoral Researcher and Rann\'{i}s Doctoral Grant PI, Reykjav\'{i}k}{Developed Gaussian-process accelerated saddle point search methods and Bayesian hierarchical benchmarks under Prof. Hannes J\'{o}nsson; ran the GP saddle-search work on Icelandic HPC infrastructure.}
+\entry{University of Iceland}{2019--2025}{Doctoral Researcher and Rann\'{i}s Doctoral Grant PI, Reykjav\'{i}k}{Developed Gaussian-process accelerated saddle point search methods and Bayesian hierarchical benchmarks under Prof. Hannes J\'{o}nsson; ran the GP saddle-search work on Icelandic HPC infrastructure.}
 \entry{Quansight Labs}{2021--2025}{Software Engineer II, remote}{Maintained \texttt{f2py} and contributed across NumPy/SciPy, meson-python, LFortran, OpenBLAS, PRIMA, and scientific build infrastructure.}
 
 \section{Education}
