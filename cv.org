@@ -697,16 +697,17 @@ Virtual session chair for the DCOP session Computational Physics III: Modeling M
 :END:
 I mentored a grad student on best practice visualizations for reproducible graphs with ~R~
 
-** IEEE P2881 :cventry:
+** IEEE P3347 and P2881 :cventry:
 :PROPERTIES:
 :CV_ENV: cventry
-:FROM: 2024
-:TO: \textsc{present}
-:NOTE: Participant
+:FROM: 2023
+:TO: 2025
+:NOTE: Working group and ballot group
 :LOCATION:
 :EMPLOYER: IEEE Standards Committee
 :END:
-Partially responsible for drafting the IEEE Standard for Neural Network Architecture Schema
+Participant in the Neural Network Architecture Schema working group (P3347).
+Ballot group member for Learning Metadata Terms (P2881, 2024--2025).
 
 ** PySEAMS: Python Bindings for d-SEAMS :cventry:
 :PROPERTIES:
@@ -3763,7 +3764,7 @@ Researcher and scientific-software engineer working on Gaussian-process saddle p
 \begin{itemize}
 \item \textbf{Journal of Open Source Software editor} (2024--present), topic editor; handled 80+ reviews across scientific software.
 \item \textbf{Nordic Research Software Engineers Association}, board member and founding secretary.
-\item \textbf{IEEE P3173 vice chair} and IEEE standards work on chemical hazard labelling; earlier standards participation in P2881 and P1940.
+\item \textbf{IEEE P3173 vice chair} (chemical hazard labelling), P3347 and P1940 participant, P2881 ballot group member.
 \item \textbf{NumFOCUS Google Summer of Code administrator} (2024--present).
 \item \textbf{National HPC Centre of Iceland consultant} (2021--2024), Simulation and Data Lab Computational Chemistry.
 \item \textbf{Triangle Scholarly Communication Institute} (2019), invited participant in a funded incubator on equity and diversity in peer review.
@@ -3941,7 +3942,7 @@ The accompanying publication list gives full references and individual contribut
 \section{Editorial and professional service}
 \skillline{Journal of Open Source Software}{Editor, 2024--present.}
 \skillline{Peer review}{Nature Communications; Physical Review A, E, Applied, and Letters; Journal of Physics: Condensed Matter; Machine Learning: Science and Technology; PLOS ONE, among others.}
-\skillline{Standards and conferences}{IEEE P3173 vice chair; participation in P2881 and P1940. ICPP 2023 artifact description and evaluation board. APS session chair, 2023--2024; Forum on Graduate Student Affairs nominating committee.}
+\skillline{Standards and conferences}{IEEE P3173 vice chair, P3347 and P1940 participant, P2881 ballot group member. ICPP 2023 artifact description and evaluation board. APS session chair, 2023--2024; Forum on Graduate Student Affairs nominating committee.}
 
 \section{Languages and residence}
 English is my working language. Icelandic permanent resident; Reykjavík is my home and where I intend to build my academic career. I will reach B1 in Icelandic within four years of appointment and take on teaching in Icelandic as my proficiency develops.
