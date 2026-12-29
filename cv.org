@@ -3698,9 +3698,12 @@ Scale=MatchLowercase]{MyriadPro}
   #3\par\vspace{0.22em}}
 \newcommand{\fitline}[3]{%
   \textbf{\color{cvTeal}#1} & \textbf{#2} & #3\\[0.18em]}
+\newsavebox{\cvjournal}
 \newcommand{\paper}[4]{%
-  \parbox[t]{0.78\linewidth}{\raggedright\textbf{#1}}\hfill
-  \parbox[t]{0.21\linewidth}{\raggedleft\sffamily\small\color{cvMuted}#2}\\[-0.08em]
+  \sbox{\cvjournal}{\sffamily\small\color{cvMuted}#2}%
+  \parbox[t]{\dimexpr\linewidth-\wd\cvjournal-1em\relax}{%
+    \raggedright\strut\textbf{#1}\strut}\hfill
+  \usebox{\cvjournal}\par\nobreak
   #3{\if\relax\detokenize{#4}\relax\else\ {\color{cvTeal}#4}\fi}\par\vspace{0.24em}}
 \newcommand{\publine}[3]{%
   {\fontsize{8.7pt}{10.0pt}\selectfont \textbf{#1}\ {\sffamily\color{cvMuted}#2.}{\if\relax\detokenize{#3}\relax\else\ {\color{cvTeal}#3}\fi}\par}\vspace{0.12em}}
