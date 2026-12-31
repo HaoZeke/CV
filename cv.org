@@ -2550,7 +2550,7 @@ Invited seminars for Rafael Gómez-Bombarelli's group at MIT and a research grou
 :FROM: 10--12 December 2024
 :TO: 10--12 December 2024
 :EMPLOYER: IISER Mohali
-:LOCATION: Mohali
+:LOCATION: India
 :END:
 Invited lecture at the International Conference on Ultrafast Nonlinear Optics and Optical Spectroscopy (UNOOS 2024).
 
