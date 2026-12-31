@@ -2180,6 +2180,15 @@ Author: \underline{R. Goswami}
 Presented at ACS Fall 2024.
 Authors: \underline{R. Goswami}, R. S., S. Goswami, and D. Goswami
 
+** bless: transparently logging program outputs :cventry:
+:PROPERTIES:
+:CV_ENV: cventry
+:FROM: July 2024
+:TO: July 2024
+:END:
+Presented at Scientific Computing in Rust 2024.
+Author: \underline{R. Goswami}
+
 ** Accelerating Saddle Searches with Gaussian Process Regression :cventry:
 :PROPERTIES:
 :CV_ENV: cventry
@@ -2278,6 +2287,15 @@ Authors: \underline{R. Goswami}, S. Goswami and D. Goswami
 :END:
 Presented at APS Mid-Atlantic Section 2022 Meeting.
 Author: \underline{R. Goswami} (Accepted)
+
+** Reproducible Research and Machine Learning for Chemistry :cventry:
+:PROPERTIES:
+:CV_ENV: cventry
+:FROM: November 2022
+:TO: November 2022
+:END:
+Presented at PyData Global Impact Program 2022.
+Author: \underline{R. Goswami}
 
 ** High Throughput Reproducible Literate Phylogenetic Analysis :cventry:
 :PROPERTIES:
@@ -2496,8 +2514,45 @@ Theory seminar, hosted by Jörg Meyer. Dimers, climbing images, and Gaussian pro
 :END:
 Invited talk at the pARTn hackathon (1--3 April 2026): practical lessons for transition-state methods. [[https://mammasmias.github.io/hackathon-pARTn/program.html][Programme]].
 
-** Invited research-group seminars
-William H. Green's and Rafael Gómez-Bombarelli's groups at MIT, Boris Kozinsky's group at Harvard, and a group seminar at Boston College. Scientific software, atomistic machine learning, and the metatensor/eOn ecosystem.
+** Towards long timescale simulations with MLIPs (eOn + Metatomic) :cventry:
+:PROPERTIES:
+:CV_ENV: cventry
+:FROM: 25 November 2025
+:TO: 25 November 2025
+:EMPLOYER: Harvard University (MIR, Boris Kozinsky group)
+:LOCATION: Cambridge, MA
+:END:
+Invited group seminar on long-timescale simulations with machine-learned interatomic potentials and the metatensor/eOn ecosystem.
+
+** eOn, saddle searches, and the RMG with local GP acceleration :cventry:
+:PROPERTIES:
+:CV_ENV: cventry
+:FROM: 25 November 2025
+:TO: 25 November 2025
+:EMPLOYER: MIT (William H. Green group)
+:LOCATION: Cambridge, MA
+:END:
+Invited group seminar on transition-state searches, local Gaussian process acceleration, and reaction-mechanism workflows.
+
+** Invited research-group seminars :cventry:
+:PROPERTIES:
+:CV_ENV: cventry
+:FROM: 2025
+:TO: 2025
+:EMPLOYER: MIT and Boston College
+:LOCATION: Boston, MA
+:END:
+Invited seminars for Rafael Gómez-Bombarelli's group at MIT and a research group at Boston College on scientific software, atomistic machine learning, and the metatensor/eOn ecosystem.
+
+** Photochemical process elucidation accelerated with statistical learning :cventry:
+:PROPERTIES:
+:CV_ENV: cventry
+:FROM: 10--12 December 2024
+:TO: 10--12 December 2024
+:EMPLOYER: IISER Mohali
+:LOCATION: India
+:END:
+Invited lecture at the International Conference on Ultrafast Nonlinear Optics and Optical Spectroscopy (UNOOS 2024).
 
 * Workshops and Schools :cventries:
 :PROPERTIES:
@@ -3410,10 +3465,10 @@ For \texttt{d-SEAMS} molecular simulation analysis engine.
 \section{Selected Presentations}
 \begin{itemize}
 \item \textbf{ACS Fall 2025} -- ``Managing concurrency for high throughput adaptive kinetic Monte Carlo'' (Washington, DC)
-\item \textbf{Psi-k 2025} -- ``Advocating for standardized APIs for common procedures'' (Liverpool, UK)
+\item \textbf{Psi-k 2025} -- ``Advocating for standardized APIs for common procedures'' (EPFL, Lausanne)
 \item \textbf{Kernel aKMC 2025} -- ``Towards a million atoms and a thousand KMC steps a day'' (Queen's, Canada)
 \item \textbf{APS Global Physics Summit 2025} -- ``Contending with concurrency across programming languages'' (Anaheim, CA)
-\item \textbf{CECAM-LTS-MAP 2024} -- ``Accelerating Saddle Searches with Gaussian Process Regression'' (Invited, Lausanne)
+\item \textbf{CECAM-LTS-MAP 2024} -- ``Accelerating Saddle Searches with Gaussian Process Regression'' (Invited, SISSA, Trieste)
 \item \textbf{IPAM TMRC2 2023} -- ``Computational Chemistry and Possible Tensor Applications'' (Invited, UCLA)
 \item \textbf{14th Icelandic HPC Workshop 2024} -- ``Scaling workflows from development to HPC''
 \end{itemize}
@@ -3816,11 +3871,12 @@ Researcher and scientific-software engineer working on Gaussian-process saddle p
 \skillline{Reproducibility stack}{Nix, pixi, Snakemake, CMake, Meson, CI, containers, Slurm, Spack, EasyBuild, LaTeX, and literate org-mode workflows.}
 
 \section{Talks and Scientific Communication}
+\compactentry{NEB and Dimer within scope of ML}{pARTn Hackathon, 2026}{Invited talk, Ruđer Bošković Institute, Zagreb. Transition-state methods in machine-learning workflows.}
 \compactentry{Managing concurrency for high throughput adaptive kinetic Monte Carlo}{ACS Fall, 2025}{Washington, DC. High-throughput aKMC concurrency and scheduling.}
 \compactentry{Towards a million atoms and a thousand KMC steps a day}{Kernel aKMC, 2025}{Queen's University, Canada. Scaling KMC/event-network methods with the B\'{e}land group.}
 \compactentry{Low Data Saddle Search Acceleration with Bayesian Performance Analysis}{ML in Chemical and Materials Sciences, 2025}{Talk on GP saddle-search acceleration and uncertainty-aware benchmarking.}
 \compactentry{Advocating for standardized APIs for common procedures}{Psi-k, 2025}{EPFL, Lausanne. Scientific-software interfaces for transition-state and atomistic workflows.}
-\compactentry{Accelerating Saddle Searches with Gaussian Process Regression}{CECAM LTS-MAP, 2024}{Invited talk, Lausanne. Long-time multi-scale simulations of activated events.}
+\compactentry{Accelerating Saddle Searches with Gaussian Process Regression}{CECAM LTS-MAP, 2024}{Invited talk, SISSA, Trieste. Long-time multi-scale simulations of activated events.}
 \compactentry{Computational Chemistry and Possible Tensor Applications}{IPAM TMRC2, 2023}{Invited talk, UCLA. Tensor methods and computational-chemistry workloads.}
 \compactentry{Development, Benchmarks and Workflows}{CECAM-ESL Advancing the Molecular Paradigm, 2024}{Reproducible benchmarking and workflow practice for electronic-structure codes.}
 
